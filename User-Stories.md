@@ -12,3 +12,4 @@
 > * As a logged out user I should be able to click a button labeled "Demo" to immediately sign in as the demo user>
 > * The demo user should have all permissions of a regular user as well as an "artist" user
 
+## To be continued...
