@@ -9,10 +9,10 @@
 
 ## 2. Songs -- FULL CRUD
 * Logged in users can play any songs
-* Logged out users can play 30 second clips of songs and then redirect to login/signup
-* Logged in users that are "artists" can add songs
-* Logged in users that are "artists" can edit their own songs 
-* Logged in users that are "artists" can delete their own songs
+* Logged out users redirect to login/signup if trying to play song
+* Logged in users can add songs
+* Logged in users can edit songs they've uploaded
+* Logged in users can delete songs they've uploaded
 
 ## 3. Playlists -- FULL CRUD
 * Any user can see any playlist
@@ -26,12 +26,20 @@
 ## 5. Continuous Play
 * Current song/queue continues to play even through site navigation
 
-## 6. Friends/Followers -- CRD **Bonus**
+## 6. Profile Page
+* Logged in users have a customizable profile page
+> * Profile Image
+> * Name
+> * Playlists
+> * Followers
+> * Songs I've uploaded
+
+## 7. Friends/Followers -- CRD **Bonus**
 * Logged in users can follow other users and their playlists (add to "friends list")
 * Logged in users can see their friends list on their profile page
 * Logged in users can delete users from their friends list
 
-## 7. Likes -- CRD **Bonus**
+## 8. Likes -- CRD **Bonus**
 * Logged in users can "like" songs
 > * Liked songs are automatically added to a default "liked songs" list
 * Logged in users can delete songs from their liked songs list
