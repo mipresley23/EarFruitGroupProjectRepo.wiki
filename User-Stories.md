@@ -9,8 +9,8 @@
 > * If I am logged in, instead of having a "login" button, I should see a "logout" button that logs me out and redirects to the generic splash screen
 
 ## As a logged out user, I would like the ability to log in with a demo user so I can test out site features without going through signup
-> * As a logged out user I should be able to click a button labeled "Demo" to immediately sign in as the demo user>
-> * The demo user should have all permissions of a regular user as well as an "artist" user
+> * As a logged out user I should be able to click a button labeled "Demo" to immediately sign in as the demo user
+> * The demo user should have all permissions of an artist
 
 ## As a logged in user classified as an artist I want to be able to upload edit and delete songs so I can share my art.
 > * As an artist user I should have an extra option to add a song
