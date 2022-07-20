@@ -1,0 +1,1 @@
+# EarFruit Redux State Shape
