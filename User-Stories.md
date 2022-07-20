@@ -19,6 +19,21 @@
 > * I should be able to delete a song if I no longer want to share it
 
 ## As any logged in user, I should be able to create, edit and/or delete playlists so I can automatically queue up many songs that I want to listen to.
-> * 
+> * From my profile page I should have the option to create a new playlist
+> * My profile page should list all of my created playlists
+> * Upon playlist creation, I should be shown a searchbar where I can search for songs to add to my list
+> * After successful creation I should be able to look at each individual playlist and be given the option to edit my playlist (songs, playlist image, etc)
+> * I should also be given the option to delete an entire playlist if I wish. 
 
+## As any user logged in or out, I should have an option to search for a particular song or artist so I can find music I'm interested in
+> * There should be a clearly marked option (button/searchfield) for searching the site
+
+## As any user of the site, I should be able to start listening to a song or queue of many songs and have that song/queue continue to play, regardless of where I am on the site.
+> * The music player should seamlessly keep playing through site navigation
+
+## As a logged in user, I want the option to follow other users and their playlists so I can listen to great mixes other people have put together
+> *
+
+## As a logged in user, I want the ability to "like" a song or album and have that song or entire album of songs be added to a "liked songs" playlist
+> *
 ## To be continued...
