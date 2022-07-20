@@ -12,11 +12,11 @@
 > * As a logged out user I should be able to click a button labeled "Demo" to immediately sign in as the demo user
 > * The demo user should have all permissions of an artist
 
-## As a logged in user classified as an artist I want to be able to upload edit and delete songs so I can share my art.
-> * As an artist user I should have an extra option to add a song
+## As a logged in user classified as an artist I want to be able to upload edit and delete songs/albums so I can share my art.
+> * As an artist user I should have an extra option to add a song/album
 > * I should have the ability to see all of the songs I own on my profile
-> * I should be able to edit details about my songs
-> * I should be able to delete a song if I no longer want to share it
+> * I should be able to edit details about my songs/albums
+> * I should be able to delete a song/album if I no longer want to share it
 
 ## As any logged in user, I should be able to create, edit and/or delete playlists so I can automatically queue up many songs that I want to listen to.
 > * From my profile page I should have the option to create a new playlist
